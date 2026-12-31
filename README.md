@@ -6,8 +6,6 @@
 
 - **تحميل ملف Android APK مباشرةً (v1.0.0 · 267 KB):**
   [تحميل MizanPro-v1.0.0.apk](https://raw.githubusercontent.com/weweyaho-ui/mizan-pro-apk/main/MizanPro-v1.0.0.apk)
-- **تحميل عبر GitHub Releases:**
-  [MizanPro-v1.0.0.apk (Release v1.0.0)](https://github.com/weweyaho-ui/mizan-pro-apk/releases/download/v1.0.0/MizanPro-v1.0.0.apk)
 - **صفحة المستودع والملفات:**
   https://github.com/weweyaho-ui/mizan-pro-apk
 
